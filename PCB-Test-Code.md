@@ -6,7 +6,7 @@ These .ino files are in the repository in their original form to download if you
 
 **Primary Controller**
 
-`
+```
 
 const int bright01 = 130;
 const int ard1_red = 9;
@@ -37,12 +37,12 @@ delay(glow01_off);
 
 }
 
-`
+```
 
 
 **Secondary Controller**
 
-`
+```
 
 const int bright01 = 130;
 const int ard1_red = 6;
@@ -73,4 +73,6 @@ delay(glow01_off);
 
 }
 
-`
+```
+
+
