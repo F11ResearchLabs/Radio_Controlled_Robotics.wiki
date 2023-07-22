@@ -1,5 +1,4 @@
 
-# **Reading Sensors - Local and I2C**  
 
 
 In this lab we look at reading a basic sensor.
