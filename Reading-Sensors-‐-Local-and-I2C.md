@@ -4,6 +4,7 @@
 In this lab we look at reading a basic IR Proximity Sensor.
 
 Here's a link to the type of sensor on Amazon:
+
 [https://www.amazon.com/s?k=ir+proximity+sensor](https://www.amazon.com/s?k=ir+proximity+sensor)
 
 
