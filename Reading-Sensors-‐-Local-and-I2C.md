@@ -19,7 +19,7 @@ We'll print the data in the Serial Monitor and have it light and LED when trigge
 
 ## **I2C Read**
 
-In this section on the master we'll read the sensor data from the slave.
+In this section we'll read the sensor data from the slave, on the master .
 After reading the sensor data, we'll light an LED on the master when the sensor is triggered.
 We'll also have the LED still lighting on the slave. This will show us if there is any noticeable latency.
 
