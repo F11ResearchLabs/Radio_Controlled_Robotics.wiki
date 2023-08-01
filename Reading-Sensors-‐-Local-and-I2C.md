@@ -19,17 +19,17 @@ Other topics we'll be introducing is the use of a _"struct"_ to help organize ou
 
 **Comparison Operators**
 
-!= (not equal to)
+`!= (not equal to)`
 
-< (less than)
+`< (less than)`
 
-<= (less than or equal to)
+`<= (less than or equal to)`
 
-== (equal to)
+`== (equal to)`
 
-> (greater than)
+`> (greater than)`
 
->= (greater than or equal to)
+`>= (greater than or equal to)`
 
 
 NOTE:
