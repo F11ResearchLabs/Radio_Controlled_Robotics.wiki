@@ -13,6 +13,23 @@ Other topics we'll be introducing is the use of a _"struct"_ to help organize ou
 
 [ Arduino Reference](https://www.arduino.cc/reference/en/)
 
+
+**Important Concepts**
+
+**Comparison Operators**
+!= (not equal to)
+< (less than)
+<= (less than or equal to)
+== (equal to)
+> (greater than)
+>= (greater than or equal to)
+
+NOTE:
+= (assignment operator) This is not an equality statement but rather "this thing" is "this thing".
+Example:
+mySensor = analogRead(4);
+
+
 ## **Local Read**
 
 In the first section we'll read the sensor locally. Meaning, we'll have the sensor on the slave device and read it on the slave, and light an LED that is also on the slave. No I2C yet.
