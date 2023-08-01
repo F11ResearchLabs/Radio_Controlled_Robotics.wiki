@@ -1,7 +1,12 @@
 
 
 
-In this lab we look at reading a basic sensor.
+In this lab we look at reading a basic IR Proximity Sensor.
+
+Here's a link to the type of sensor on Amazon:
+
+
+
 Other topics we'll be introducing is the use of a _"struct"_ to help organize our variables. This will seem more effort than it's worth in this small application but it will be very helpful as we add more sensors.
 
 ## **Local Read**
