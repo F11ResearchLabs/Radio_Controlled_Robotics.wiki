@@ -1,4 +1,4 @@
-To accommodate for the variation in the switch signal, we can modify the if statements to check for a range of pulse durations rather than a specific value.
+To accommodate for the variation in the switch signal, we can modify the if statements to check for a range of pulse duration rather than a specific value.
 
 Here's the code with a +-100ms tolerance:
 
