@@ -5,7 +5,7 @@ Here's the code with a +-100ms tolerance:
 
 CODE
 
-```
+```C++
 int receiverPin = 2; // the pin the receiver signal is connected to
 int pulseDuration; // variable to hold the pulse duration
 int ledPin = 13; // the pin the LED is connected to
