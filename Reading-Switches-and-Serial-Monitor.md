@@ -51,7 +51,7 @@ Example 2
 
 You can easily change the code so that the LED is turned on when the button is pressed instead of when the button is released. To do this, you can invert the logic of the `digitalRead()` function.
 
-
+```C++
 // Example 2
 const int buttonPin = 6; // Define pin number for button
 const int ledPin = 4; // Define pin number for LED
@@ -69,6 +69,7 @@ digitalWrite(ledPin, ledState); // Set LED state to inverted button state
 Serial.println(buttonState); // Print button state to serial monitor
 delay(10); // Wait for 10ms
 }
+```
 
 In this code, we use the `!` (NOT) operator to invert the value of `buttonState`, which is HIGH when the button is not pressed and LOW when the button is pressed. By inverting this value, `ledState` will be HIGH when the button is pressed and LOW when the button is not pressed. We then use `digitalWrite()` to set the state of the LED to `ledState`, which will turn the LED on when the button is pressed.
 
@@ -79,7 +80,8 @@ Example 3
 
 Alternatively, if you want to keep the logical state names as `HIGH` and `LOW`, you can use an `if` statement to set a variable to 1 when the button is pressed and 0 when the button is not pressed.
 
-
+```C++
+//Example 3
 const int buttonPin = 6; // Define pin number for button
 const int ledPin = 4; // Define pin number for LED
 
@@ -99,7 +101,7 @@ void loop() {
   Serial.println(buttonState); // Print button state to serial monitor
   delay(10); // Wait for 10ms
 }
-
+```
 
 
 In this code, we use an `if` statement to check if the button is pressed by testing if the `buttonState` variable is equal to `LOW`. If the button is pressed, we set the `buttonPressed` variable to 1, otherwise, we leave it at 0. We then set the state of the LED to the value of the `buttonPressed` variable, and we print the state of the button to the serial monitor as `buttonState`.
