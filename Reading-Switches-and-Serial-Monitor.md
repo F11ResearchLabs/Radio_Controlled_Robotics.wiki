@@ -21,7 +21,7 @@ Example 1
 
 This code uses a switch connected to a digital input pin to turn an LED on and off, and it also prints the state of the switch to the serial monitor.
 
-
+```C++
 // Example 1
 const int buttonPin = 6; // Define pin number for button
 const int ledPin = 4; // Define pin number for LED
@@ -38,7 +38,7 @@ digitalWrite(ledPin, buttonState); // Set LED state to button state
 Serial.println(buttonState); // Print button state to serial monitor
 delay(10); // Wait for 10ms
 }
-
+```
 
 
 Note that in this example, we are using the internal pull-up resistor of the Arduino's digital input pin to avoid the need for an external resistor. 
