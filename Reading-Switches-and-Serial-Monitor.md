@@ -7,6 +7,7 @@ You will need to solder a momentary switch to
 As a small variance, we’ll be using the “const int” operator rather than the “#define”.
 
 
+
 **Concepts**
 
 Reading the state of an input into a variable
@@ -16,6 +17,7 @@ Using ! to flip a value
 	!X = false
 
 Pullup and pulldown
+
 
 
 
