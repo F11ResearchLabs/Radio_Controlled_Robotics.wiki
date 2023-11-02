@@ -8,6 +8,7 @@ As a small variance, we’ll be using the “const int” operator rather than t
 
 
 
+
 **Concepts**
 
 Reading the state of an input into a variable
@@ -17,6 +18,7 @@ Using ! to flip a value
 	!X = false
 
 Pullup and pulldown
+
 
 
 
