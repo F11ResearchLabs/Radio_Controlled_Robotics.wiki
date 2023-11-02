@@ -1,11 +1,11 @@
-Overview
+**Overview**
 In this exercise we’ll be looking at how to blink an LED with a switch.
 You will need to solder a momentary switch to 
 
 As a small variance, we’ll be using the “const int” operator rather than the “#define”.
 
 
-Concepts
+**Concepts**
 
 Reading the state of an input into a variable
 
@@ -17,7 +17,7 @@ Pullup and pulldown
 
 
 
-Example 1
+**Example 1**
 
 This code uses a switch connected to a digital input pin to turn an LED on and off, and it also prints the state of the switch to the serial monitor.
 
@@ -46,7 +46,7 @@ Note that in this example, we are using the internal pull-up resistor of the Ard
 Without a pull-up resistor, the input pin would be floating, and it could pick up interference from the environment, causing false readings. By enabling the internal pull-up resistor with the `INPUT_PULLUP` parameter in `pinMode()`, we ensure that the input pin is pulled HIGH when the button is not pressed. When the button is pressed, it grounds the input pin, pulling it LOW, and we can detect this with `digitalRead()`.
 
 
-Example 2
+**Example 2**
 
 
 You can easily change the code so that the LED is turned on when the button is pressed instead of when the button is released. To do this, you can invert the logic of the `digitalRead()` function.
@@ -76,7 +76,7 @@ In this code, we use the `!` (NOT) operator to invert the value of `buttonState`
 Note that we also need to invert the state we print to the serial monitor to match the new logic.
 
 
-Example 3
+**Example 3**
 
 Alternatively, if you want to keep the logical state names as `HIGH` and `LOW`, you can use an `if` statement to set a variable to 1 when the button is pressed and 0 when the button is not pressed.
 
